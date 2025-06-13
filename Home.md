@@ -12,3 +12,7 @@
 - https://github.com/mattn/nostr-relay-benchmark
 - https://www.youtube.com/watch?v=0G76WQMf1PY
   - https://github.com/akiomik/xk6-nostr
+
+### Cache
+
+- https://github.com/fiatjaf/js-eventstore-benchmark
