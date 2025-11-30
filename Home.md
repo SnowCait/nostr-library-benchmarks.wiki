@@ -5,6 +5,7 @@
 - https://github.com/fiatjaf/nostr-json-benchmarks
 - https://github.com/nbd-wtf/go-nostr/tree/master/binary
 - https://github.com/mleku/nostrbench
+- https://gist.github.com/syusui-s/0e8a78e9d94edb505c034449b08fc945
 
 ### Relay
 
